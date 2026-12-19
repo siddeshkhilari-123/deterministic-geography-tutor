@@ -1,0 +1,63 @@
+{
+  "topics": [
+    {
+      "topic": "Oceans",
+      "keywords": [
+        "ocean",
+        "oceans",
+        "largest ocean",
+        "pacific",
+        "atlantic",
+        "indian ocean",
+        "arctic ocean",
+        "southern ocean",
+        "sea water",
+        "salt water"
+      ],
+      "approved_answer": "Earth has five named oceans: the Pacific, Atlantic, Indian, Southern, and Arctic. The Pacific Ocean is the largest. Oceans cover most of Earth's surface and contain salt water."
+    },
+    {
+      "topic": "Continents",
+      "keywords": [
+        "continent",
+        "continents",
+        "how many continents",
+        "africa",
+        "antarctica",
+        "asia",
+        "europe",
+        "north america",
+        "south america",
+        "australia"
+      ],
+      "approved_answer": "In the commonly taught seven-continent model, the continents are Africa, Antarctica, Asia, Europe, North America, South America, and Australia. A continent is a large, continuous area of land."
+    },
+    {
+      "topic": "Rivers",
+      "keywords": [
+        "river",
+        "rivers",
+        "river source",
+        "river mouth",
+        "tributary",
+        "watercourse",
+        "flowing water"
+      ],
+      "approved_answer": "A river is flowing water that usually moves downhill from a source toward a lake, sea, or another river. Rivers can provide water for people, plants, and animals, and they shape the land as they flow."
+    },
+    {
+      "topic": "Climate",
+      "keywords": [
+        "climate",
+        "weather patterns",
+        "climate zone",
+        "climate zones",
+        "tropical climate",
+        "temperate climate",
+        "polar climate",
+        "long-term weather"
+      ],
+      "approved_answer": "Climate is the usual pattern of weather in a place over a long period of time. It includes patterns such as temperature and rainfall. Climate is different from weather, which can change from day to day."
+    }
+  ]
+}
